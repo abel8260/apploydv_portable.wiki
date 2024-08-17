@@ -1,4 +1,4 @@
-Resume: 
+<b> Resume: </b>
 
 ---
 
