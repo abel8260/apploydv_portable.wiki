@@ -3,7 +3,7 @@
   - **Url:** https://github.com/abel8260/apploydv_portable/wiki/Sumary/
 
 ### 1. **HTML Structure**
-   - **Overview:** Outlines the basic layout of the HTML document, including the `<!DOCTYPE html>`, `<head>`, and `<body>` sections.
+   - **Overview:** HTML (HyperText Markup Language) is fundamental to web development, providing the structure and semantic meaning of a webpage. It organizes content with tags that define headings, paragraphs, links, and other elements, ensuring accessibility and clarity. In this project, HTML is crucial for building a well-structured, responsive design that enhances user experience and search engine optimization. Proper use of semantic tags improves the page's readability and functionality.
    - **Purpose:** Provides the framework for the webpage's content and design.
    - **Url**: https://github.com/abel8260/apploydv_portable/wiki/HTML-structure
 
