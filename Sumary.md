@@ -5,6 +5,7 @@
 ### 1. **HTML Structure**
    - **Overview:** Outlines the basic layout of the HTML document, including the `<!DOCTYPE html>`, `<head>`, and `<body>` sections.
    - **Purpose:** Provides the framework for the webpage's content and design.
+   - **Url**: https://github.com/abel8260/apploydv_portable/wiki/HTML-structure
 
 ### 2. **Head Section**
    - **Meta Tags:** Includes character encoding, viewport settings, and SEO-related tags like description, keywords, and author.
