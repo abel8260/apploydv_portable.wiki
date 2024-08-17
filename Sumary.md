@@ -11,6 +11,7 @@
    - **Meta Tags:** Includes character encoding, viewport settings, and SEO-related tags like description, keywords, and author.
    - **Title & Favicon:** Defines the webpage's title and favicon for browser tabs.
    - **Stylesheets:** Links external CSS files for styling.
+   - **Url:** https://github.com/abel8260/apploydv_portable/wiki/Head-Section
 
 ### 3. **CSS Styles**
    - **Global Styles:** General styles applied to all elements, such as margins, padding, and font-family.
