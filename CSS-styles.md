@@ -1,6 +1,11 @@
 CSS code:
 
 ### 1. **Universal Selector (`*`)**:
+
+   - **margin: 0px**: Resets all element margins to zero to eliminate default spacing.
+   - **padding: 0px**: Resets all element padding to zero to ensure consistent spacing.
+   - **box-sizing: border-box**: Includes padding and border in the element’s total width and height, simplifying layout calculations.
+   - **font-family**: 'Roboto', sans-serif;: Sets the font to 'Roboto' or a generic sans-serif font, providing a clean and modern typography.
    - **Comment**: Resets margin and padding for all elements, ensuring consistent spacing across the page. Sets the box-sizing property to border-box, which includes padding and border in the element’s total width and height.
 
 ### 2. **HTML and Body (`html, body`)**:
