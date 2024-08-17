@@ -8,9 +8,8 @@
    - **Url**: https://github.com/abel8260/apploydv_portable/wiki/HTML-structure
 
 ### 2. **Head Section**
-   - **Meta Tags:** Includes character encoding, viewport settings, and SEO-related tags like description, keywords, and author.
-   - **Title & Favicon:** Defines the webpage's title and favicon for browser tabs.
-   - **Stylesheets:** Links external CSS files for styling.
+   - **Overview:** Meta tags provide essential metadata about a webpage, including character encoding, viewport settings for responsive design, and SEO-related tags like description, keywords, and author. The title and favicon define the webpage's title that appears in the browser tab and the small icon displayed next to it, respectively. Stylesheets link to external CSS files, which are used to apply consistent styling and formatting across the webpage.
+   - **Purpose:** Meta tags give essential info about the page to browsers and search engines, affecting how it’s displayed and found. The title and favicon make the page easy to identify in browser tabs. Stylesheets apply consistent styling to make the page look polished and uniform.
    - **Url:** https://github.com/abel8260/apploydv_portable/wiki/Head-Section
 
 ### 3. **CSS Styles**
