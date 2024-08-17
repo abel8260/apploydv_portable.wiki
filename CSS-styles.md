@@ -16,7 +16,7 @@ CSS code:
 ### 3. **Anchor (`a`)**:
    - **text-decoration: none;**: Removes the default underline from hyperlinks.
    - **color: white;**: Sets the color of text within links to white for better visibility against the black background.
-   - **Comment**: Removes underlines from links and sets their color to white, making them stand out against the black background.
+   - **´Comment`**: Removes underlines from links and sets their color to white, making them stand out against the black background.
 
 ### 4. **Navigation Section (`.nav_2_p`)**:
    - **Comment**: Centers the text vertically and horizontally within its container. Positions it relative to allow for positioning adjustments.
