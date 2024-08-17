@@ -9,7 +9,7 @@
 
 ### 2. **Head Section**
    - **Overview:** Meta tags provide essential metadata about a webpage, including character encoding, viewport settings for responsive design, and SEO-related tags like description, keywords, and author. The title and favicon define the webpage's title that appears in the browser tab and the small icon displayed next to it, respectively. Stylesheets link to external CSS files, which are used to apply consistent styling and formatting across the webpage.
-   - **Purpose:** Meta tags give essential info about the page to browsers and search engines, affecting how it’s displayed and found. The title and favicon make the page easy to identify in browser tabs. Stylesheets apply consistent styling to make the page look polished and uniform.
+   - **Purpose:** Meta tags offer crucial page info. The title and favicon identify the page, while stylesheets ensure consistent design.
    - **Url:** https://github.com/abel8260/apploydv_portable/wiki/Head-Section
 
 ### 3. **CSS Styles**
