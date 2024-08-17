@@ -14,7 +14,7 @@
 
 ### 3. **CSS Styles**
    - **Overview:** The CSS topics you've outlined—Global Styles, Layout Styles, and Media Queries—cover essential aspects of styling web pages. Global Styles provide a consistent look across the site by defining base properties like margins, padding, and font-family for all elements. Layout Styles focus on organizing content and structuring the page, including positioning and responsiveness, ensuring that elements are arranged correctly and adjust seamlessly to various screen sizes. Media Queries are crucial for tailoring the design to different devices, especially mobiles, by applying specific styles based on screen dimensions, enhancing the user experience across diverse platforms.
-   - **Purpose:**CSS is used to style and layout web pages, controlling elements' appearance and positioning to create visually appealing and responsive designs.
+   - **Purpose:** CSS is used to style and layout web pages, controlling elements' appearance and positioning to create visually appealing and responsive designs.
 
 ### 4. **Navigation Panel (`painel-nav-1-recente`)**
    - **Purpose:** Displays category headers (e.g., "Popular," "Games") with associated images.
