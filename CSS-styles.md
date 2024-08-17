@@ -9,7 +9,9 @@ CSS code:
    - **´Comment`**: Resets margin and padding for all elements, ensuring consistent spacing across the page. Sets the box-sizing property to border-box, which includes padding and border in the element’s total width and height.
 
 ### 2. **HTML and Body (`html, body`)**:
-   - **Comment**: Sets the height of both the HTML and body elements to 100% of the viewport height. Applies a black background color to the entire page.
+   - **height: 100%;: Ensures both html and body elements take up the full height of the viewport.
+   - **background-color: black;: Sets a black background color for the entire page, creating a dark theme.
+   - **´Comment`**: Sets the height of both the HTML and body elements to 100% of the viewport height. Applies a black background color to the entire page.
 
 ### 3. **Anchor (`a`)**:
    - **Comment**: Removes underlines from links and sets their color to white, making them stand out against the black background.
