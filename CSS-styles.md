@@ -19,7 +19,11 @@ CSS code:
    - **´Comment`**: Removes underlines from links and sets their color to white, making them stand out against the black background.
 
 ### 4. **Navigation Section (`.nav_2_p`)**:
-   - **Comment**: Centers the text vertically and horizontally within its container. Positions it relative to allow for positioning adjustments.
+   - **text-align: center;**: Centers text horizontally within the navigation section.
+   - **top: 37%;**: Positions the navigation section 37% from the top of its containing element.
+   - **vertical-align**: middle;: Aligns text vertically in the middle of the section.
+   - **position: relative;**: Allows for positioning adjustments relative to its normal position.
+   - **´Comment`**: Centers the text vertically and horizontally within its container. Positions it relative to allow for positioning adjustments.
 
 ### 5. **General Division (`.div_sp_1_ger_1`)**:
    - **Comment**: Defines the position and size of a specific division, with a grey border and relative positioning.
