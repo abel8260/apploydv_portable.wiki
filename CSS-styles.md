@@ -95,7 +95,12 @@ It emphasizes:
    - **´Comment`**: Changes the background color of side panels when hovered over or activated to enhance interactivity.
 
 ### 14. **Panel Image (`.img_painel_1`)**:
-   - **Comment**: Sets the dimensions and positioning of an image within a panel section.
+   - **width: 4%;**: Sets the width of the panel image to 4% of its containing element’s width.
+   - **height: 90%;**: Sets the height of the panel image to 90% of its containing element’s height.
+   - **float: left;**: Floats the panel image to the left, allowing other content to wrap around it.
+   - **top: 2%;**: Positions the image 2% from the top of its containing element.
+   - **position: relative;**: Allows for positioning adjustments relative to its normal flow.
+   - **´Comment`**: Sets the dimensions and positioning of an image within a panel section.
 
 ### 15. **Panel Backgrounds (`.painel-imgs`, `.painel-imgs1`, `.painel-imgs2`, etc.)**:
    - **Comment**: Defines the background colors and dimensions for various panel sections, including image panels and card sections.
