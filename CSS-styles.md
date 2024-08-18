@@ -141,4 +141,7 @@ It emphasizes:
    - **´Comment`**: Styles the section for recent content with a background color and image.
 
 ### 21. **Responsive Design (`@media screen and (max-width: 600px)`)**:
-   - **Comment**: Contains CSS rules that apply to screens narrower than 600px, adjusting layout and sizing for mobile devices. Changes include resizing panels, adjusting card sizes, and modifying layout float directions.
+   - **float: none;**: Removes floating for elements to ensure a vertical layout on small screens.
+   - **width: 100%;**: Sets the width of elements to 100% for better use of space on small screens.
+   - **height: auto;**: Adjusts the height of elements to automatically fit their content.
+   - **´Comment`**: Contains CSS rules that apply to screens narrower than 600px, adjusting layout and sizing for mobile devices. Changes include resizing panels, adjusting card sizes, and modifying layout float directions.
