@@ -30,4 +30,4 @@ Description of the purpose of these images:
    - **Purpose**: The "eadebol-5-theme.png" image serves a thematic or decorative role within its respective card, reinforcing the card's content with relevant visuals that enhance the overall design.
 
 ### 10. **Eadebol-5 Tam (`./img_geral/eadebol-5-tam.png`)**:
-    - **Purpose**: This image, "eadebol-5-tam.png," might indicate size, dimensions, or a specific characteristic of the content within the card, offering additional detail or context to the user.
+   - **Purpose**: This image, "eadebol-5-tam.png," might indicate size, dimensions, or a specific characteristic of the content within the card, offering additional detail or context to the user.
