@@ -83,7 +83,12 @@ It emphasizes:
    - **´Comment`**: Styles another side panel with similar properties to the previous one but floats it to the right.
 
 ### 12. **Navigation Text (`.nav_1_p`)**:
-   - **Comment**: Sets the color, padding, and positioning of text within the navigation section.
+   - **color**: white;: Sets the text color to white for better contrast against the black background.
+   - **padding**: 15px;: Adds 15 pixels of padding around the text for spacing.
+   - **left: 7%;**: Positions the navigation text 7% from the left edge of its containing element.
+   - **top: 8%;**: Positions the navigation text 8% from the top of its containing element.
+   - **position: relative;**: Allows for positioning adjustments relative to its normal flow.
+   - **´Comment`**: Sets the color, padding, and positioning of text within the navigation section.
 
 ### 13. **Hover and Active States (`.div_sp_1_ger_2:hover`, `.div_sp_1_ger_2:active`, `.div_sp_2_ger_2:hover`, `.div_sp_2_ger_2:active`)**:
    - **Comment**: Changes the background color of side panels when hovered over or activated to enhance interactivity.
