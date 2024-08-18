@@ -4,7 +4,6 @@ It emphasizes:
 - **Consistent Design**: By setting default styles for margins, padding, and font, the CSS ensures a uniform appearance.
 - **Dark Theme**: Background colors are predominantly black and shades of grey, with contrasting text and borders for readability.
 - **Responsive Layout**: Media queries adjust the layout for smaller screens, ensuring the design remains functional and visually appealing on mobile devices.
-- **Interactive Elements**: Styles for hover and active states enhance user interaction with visual feedback.
 
 ### 1. **Universal Selector (`*`)**:
 
@@ -60,7 +59,10 @@ It emphasizes:
    - **´Comment`**: Sets the dimensions and positioning of an image within the title section.
 
 ### 9. **Panel Container (`.div_geral_2_painel`)**:
-   - **Comment**: Defines the style for a panel section with a black background and a height of 10% of the viewport height.
+   - **background-color: black;**: Sets a black background color for the panel container.
+   - **width: 100%;**: Ensures the panel container spans the full width of its containing element.
+   - **height: 10%;**: Sets the height of the panel container to 10% of the viewport height.
+   - **´Comment`**: Defines the style for a panel section with a black background and a height of 10% of the viewport height.
 
 ### 10. **Side Panel (`.div_sp_1_ger_2`)**:
    - **Comment**: Styles a side panel with a grey background, border, and rounded corners. Floats it to the left.
