@@ -30,7 +30,7 @@
 
 ### 6. **Image Handling**
    - **Purpose:** Uses images to visually represent different content within the cards and navigation panels.
-   - **Optimization:** Ensures images are responsive and well-aligned within the design.
+   - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Image-Handling.
 
 ### 7. **Responsive Design**
    - **Overview:** Uses media queries to adapt the layout for mobile and desktop views.
