@@ -34,6 +34,6 @@
    - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Image-Handling.
 
 ### 7. **Responsive Design**
-   - **Overview:** Uses media queries to adapt the layout for mobile and desktop views.
+   - **Overview:** Media queries are crucial for creating responsive designs that adapt to various screen sizes. By targeting specific viewport widths, such as 600px or less, you can apply CSS rules that optimize text readability, container layouts, and element visibility on smaller screens. Adjustments like increasing font size, expanding container widths, and hiding non-essential elements ensure that the website remains user-friendly and accessible across different devices. Overall, these techniques help maintain a seamless and effective user experience.
    - **Purpose:** Enhances user experience by ensuring the page looks good on all devices.
    - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Media-query.
