@@ -135,7 +135,10 @@ It emphasizes:
    - **´Comment`**: Defines the styles for different sections within the card, adjusting sizes and colors.
 
 ### 20. **Recent Section (`.painel-nav-1-recente`)**:
-   - **Comment**: Styles the section for recent content with a background color and image.
+   - **background-color: #ffcc00;**: Sets a yellow background color for the recent section.
+   - **height: 25%;**: Defines the height of the recent section as 25% of its containing element’s height.
+   - **background-image: url("path/to/image.jpg");**: Sets a background image for the recent section, adding visual interest.
+   - **´Comment`**: Styles the section for recent content with a background color and image.
 
 ### 21. **Responsive Design (`@media screen and (max-width: 600px)`)**:
    - **Comment**: Contains CSS rules that apply to screens narrower than 600px, adjusting layout and sizing for mobile devices. Changes include resizing panels, adjusting card sizes, and modifying layout float directions.
