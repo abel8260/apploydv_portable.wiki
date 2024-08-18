@@ -16,10 +16,23 @@ The media query in the CSS of the provided HTML code plays a crucial role in ada
    - These techniques ensure that your website is responsive and user-friendly, adapting seamlessly to various screen sizes and enhancing the overall user experience.
 
 ### 2. **Adjustments for Layout and Dimensions**:
-   - **`.div_sp_1_ger_1`**: The width is changed to 100%, and the border is adjusted to 3px. This ensures that the container spans the entire width of smaller screens and is visually distinct with a thicker border.
-   - **`.nav_2_p`**: The text alignment is centered, and the top position is reduced to 30%. This adjustment helps in repositioning the navigation to fit better within a smaller viewport, maintaining readability and usability.
-   - **`.img_painel_1`**: The width is increased to 20%, making it more prominent on smaller screens. This ensures that important images remain visible and appropriately scaled for mobile users.
-   - **`.painel-imgs1`, `.painel-imgs2`, `.painel-imgs3`**: These classes are adjusted to occupy 100% width and 66% height, providing a more streamlined and accessible layout for images on smaller devices.
+### 2.1. **.div_sp_1_ger_1**:
+   - For better adaptation to smaller screens, the `.div_sp_1_ger_1` class is adjusted to have a width of 100%. This change ensures that the container takes up the full width of the viewport, making it more suitable for mobile devices. Additionally, the border thickness is increased to 3px, making the container more visually distinct. This thicker border enhances the container's visibility and provides a clear separation from other elements, contributing to a cleaner and more organized layout on smaller screens.
+
+### 2.2. **.nav_2_p**:
+   - The `.nav_2_p` class has its text alignment centered and its top position reduced to 30%. Centering the text ensures that the navigation items are visually balanced and easier to read on smaller screens. Reducing the top position helps to reposition the navigation menu, making it fit better within the limited space of a smaller viewport. These adjustments are crucial for maintaining both the functionality and aesthetics of the navigation on mobile devices, enhancing user experience by keeping the content accessible and well-organized.
+
+### 2.3. **.img_painel_1**:
+   - The `.img_painel_1` class is modified to have a width of 20%, making the image more prominent on smaller screens. This increase in width ensures that important images are scaled appropriately and remain visible to mobile users. By adjusting the width, the image can be better viewed without losing clarity or relevance. This change helps in maintaining the visual impact of key images, ensuring they are effectively displayed and contribute positively to the overall mobile user experience.
+
+### 2.4. **.painel-imgs1, .painel-imgs2, .painel-imgs3**:
+   - The classes `.painel-imgs1`, `.painel-imgs2`, and `.painel-imgs3` are set to occupy 100% width and 66% height. This adjustment provides a more streamlined layout for images on smaller devices. By setting the width to 100%, the images span the entire width of the viewport, ensuring they are fully visible without horizontal scrolling. The height adjustment to 66% helps to maintain the aspect ratio of the images while fitting them comfortably within the smaller screen dimensions. These changes improve the accessibility and presentation of images, making the layout more responsive and user-friendly.
+
+### 2.5. **Visual Impact**:
+   - These CSS adjustments collectively enhance the visual impact and usability of the web page on smaller screens. By ensuring that containers, navigation, and images are appropriately sized and positioned, the layout becomes more adaptable to varying screen sizes. This results in a more cohesive and aesthetically pleasing design that maintains functionality and readability across different devices, particularly mobile phones.
+
+### 2.6. **User Experience**:
+   - The modifications made to these CSS classes are aimed at improving user experience on smaller screens. By making containers span the full width, centering text, increasing image prominence, and adjusting image sizes, the design becomes more accessible and engaging for mobile users. These changes address common issues faced on smaller devices, such as cramped layouts and hard-to-read text, ensuring that the website remains user-friendly and visually appealing.
 
 ### 3. **Card Layout Adjustments**:
    - **`.painel-cards-1`, `.painel-cards-2`, `.painel-cards-3`**: These classes are adjusted to have a height of 450% and width of 100%, allowing the cards to expand and stack vertically, which is more suitable for mobile screens. This layout ensures that the cards are easily accessible and do not appear cramped.
