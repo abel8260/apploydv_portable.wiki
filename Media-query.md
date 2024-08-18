@@ -54,7 +54,22 @@ The media query in the CSS of the provided HTML code plays a crucial role in ada
    - The adjustments made to the `.painel-cards-1`, `.painel-cards-2`, `.painel-cards-3`, and `.card` classes contribute significantly to user accessibility on mobile devices. By expanding the cards vertically, utilizing the full width, and optimizing the height, the design ensures that the cards are easily accessible and readable. These changes help in creating a mobile-friendly layout that enhances the overall user experience by providing a clean, well-organized interface.
 
 ### 4. **Visual and Functional Enhancements**:
-   - **`.recente`**: The width is set to 100%, ensuring that recent or featured images are displayed prominently on smaller screens. This adjustment helps maintain the focus on key content.
-   - **Borders and Radius**: The borders and border-radius properties of elements are altered to ensure that they fit well within the mobile layout. Rounded corners are removed from some elements to better match the flat design commonly used in mobile interfaces.
+### 4.1. **.recente**:
+   - The `.recente` class is adjusted with a width of 100%, which ensures that recent or featured images occupy the entire width of the screen on smaller devices. This full-width setting is crucial for making key images stand out and ensuring they are easily viewable. By covering the entire screen width, the `.recente` class enhances the visibility and impact of important content, making sure that it captures users' attention effectively on mobile screens.
 
-Overall, the media query’s CSS adjustments are aimed at improving the user experience by making the layout more responsive, ensuring that content is displayed clearly and effectively on smaller devices.
+### 4.2. **Focus on Key Content**:
+   - The emphasis on key content is maintained through the `.recente` class's width adjustment. By setting the width to 100%, the design prioritizes the display of recent or featured images, ensuring they are prominent and cannot be missed by users. This approach helps in showcasing important updates or highlights in a way that is both engaging and accessible, enhancing the overall user experience on mobile devices.
+
+### 4.3. **Borders and Radius**:
+   - The adjustment of borders and border-radius properties plays a significant role in adapting the design to mobile interfaces. Modifying these properties helps ensure that elements fit seamlessly within the mobile layout. For instance, removing rounded corners from some elements aligns with the flat design trend that is prevalent in mobile design, contributing to a cleaner and more modern appearance.
+
+### 4.4. **Flat Design Adaptation**:
+   - The removal of rounded corners in favor of a flatter design helps in creating a visually consistent mobile interface. Flat design, characterized by clean lines and minimalistic aesthetics, is often preferred in mobile layouts due to its simplicity and ease of use. By adapting the border-radius properties, the design achieves a look that is both contemporary and functional, improving the overall visual coherence of the mobile site.
+
+### 4.5. **Element Fit**:
+   - Adjusting the borders and border-radius properties ensures that elements are better suited to the mobile layout. Elements that are too stylized or have excessive borders may not fit well within the constrained space of a mobile screen. By simplifying these design features, the layout becomes more practical and user-friendly, aligning with mobile design principles that prioritize ease of navigation and readability.
+
+### 4.6. **User Experience Improvement**:
+   - These CSS adjustments, including the full-width setting for images and modifications to borders and border-radius, are aimed at enhancing user experience on mobile devices. By focusing on key content and adapting design elements to fit a flat design aesthetic, the layout becomes more accessible and visually appealing. These changes contribute to a smoother and more engaging interaction for users, ensuring that the mobile interface meets their needs effectively.
+
+   **Conclusion:** Overall, the media query’s CSS adjustments are aimed at improving the user experience by making the layout more responsive, ensuring that content is displayed clearly and effectively on smaller devices.
