@@ -5,12 +5,12 @@
 ### 1. **HTML Structure**
    - **Overview:** HTML (HyperText Markup Language) is fundamental to web development, providing the structure and semantic meaning of a webpage. It organizes content with tags that define headings, paragraphs, links, and other elements, ensuring accessibility and clarity. In this project, HTML is crucial for building a well-structured, responsive design that enhances user experience and search engine optimization. Proper use of semantic tags improves the page's readability and functionality.
    - **Purpose:** Provides the framework for the webpage's content and design.
-   - **Url**: https://github.com/abel8260/apploydv_portable/wiki/HTML-structure
+   - **Link:** https://github.com/abel8260/apploydv_portable/wiki/HTML-structure
 
 ### 2. **Head Section**
    - **Overview:** Meta tags provide essential metadata about a webpage, including character encoding, viewport settings for responsive design, and SEO-related tags like description, keywords, and author. The title and favicon define the webpage's title that appears in the browser tab and the small icon displayed next to it, respectively. Stylesheets link to external CSS files, which are used to apply consistent styling and formatting across the webpage.
    - **Purpose:** Meta tags offer crucial page info. The title and favicon identify the page, while stylesheets ensure consistent design.
-   - **Url:** https://github.com/abel8260/apploydv_portable/wiki/Head-Section
+   - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Head-Section
 
 ### 3. **CSS Styles**
    - **Overview:** The CSS topics you've outlined—Global Styles, Layout Styles, and Media Queries—cover essential aspects of styling web pages. Global Styles provide a consistent look across the site by defining base properties like margins, padding, and font-family for all elements. Layout Styles focus on organizing content and structuring the page, including positioning and responsiveness, ensuring that elements are arranged correctly and adjust seamlessly to various screen sizes. Media Queries are crucial for tailoring the design to different devices, especially mobiles, by applying specific styles based on screen dimensions, enhancing the user experience across diverse platforms.
@@ -18,8 +18,9 @@
    - **Link:** https://github.com/abel8260/apploydv_portable/wiki/CSS-styles.
 
 ### 4. **Navigation Panel (`painel-nav-1-recente`)**
+   - **Overview:** The painel-nav-1-recente element is a key section of the webpage, designed to prominently display recent or featured content. It includes an image element that serves as a visual marker for popular items or updates. The styling of this element, as indicated by its class name, ensures it stands out through distinct background color and size. This section effectively draws user attention to the most current or relevant information on the page.
    - **Purpose:** Displays category headers (e.g., "Popular," "Games") with associated images.
-   - **Functionality:** Helps users easily navigate between different content sections.
+   - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Navigation-Panel
   
 
 ### 5. **Card Layout (`painel-cards-1`)**
