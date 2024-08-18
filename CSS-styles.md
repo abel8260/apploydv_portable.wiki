@@ -40,7 +40,10 @@ It emphasizes:
    - **´Comment`**: Defines the position and size of a specific division, with a grey border and relative positioning.
 
 ### 6. **Menu Container (`.div_geral_1_menu`)**:
-   - **Comment**: Styles the top menu bar with a black background and sets its height to 10% of the viewport height.
+   - **background-color: black;**: Sets a black background color for the menu container.
+   - **width: 100%;**: Ensures the menu container spans the full width of its containing element.
+   - **height: 10%;**: Sets the height of the menu container to 10% of the viewport height.
+   - **´Comment`**: Styles the top menu bar with a black background and sets its height to 10% of the viewport height.
 
 ### 7. **Title Container (`.div_title_geral`)**:
    - **Comment**: Styles the title section with a black background and sets its height to 30% of the viewport height.
