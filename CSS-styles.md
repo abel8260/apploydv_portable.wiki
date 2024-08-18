@@ -32,11 +32,11 @@ It emphasizes:
    - **´Comment`**: Centers the text vertically and horizontally within its container. Positions it relative to allow for positioning adjustments.
 
 ### 5. **General Division (`.div_sp_1_ger_1`)**:
-   - **left: 47%;: Positions the division 47% from the left edge of its containing element.
-   - **width: 8%;: Sets the width of the division to 8% of its containing element’s width.
-   - **height: 100%;: Ensures the division takes up the full height of its containing element.
-   - **border: 1px solid grey;: Adds a 1-pixel solid grey border around the division.
-   - **position: relative;: Positions the division relative to its normal flow, allowing for further positioning adjustments.
+   - **left: 47%;**: Positions the division 47% from the left edge of its containing element.
+   - **width: 8%;**: Sets the width of the division to 8% of its containing element’s width.
+   - **height: 100%;**: Ensures the division takes up the full height of its containing element.
+   - **border: 1px solid grey;**: Adds a 1-pixel solid grey border around the division.
+   - **position: relative;**: Positions the division relative to its normal flow, allowing for further positioning adjustments.
    - **´Comment`**: Defines the position and size of a specific division, with a grey border and relative positioning.
 
 ### 6. **Menu Container (`.div_geral_1_menu`)**:
