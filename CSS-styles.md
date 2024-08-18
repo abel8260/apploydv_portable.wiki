@@ -109,7 +109,10 @@ It emphasizes:
    - **´Comment`**:  Defines the background colors and dimensions for various panel sections, including image panels and card sections.
 
 ### 16. **Card Container (`.painel-cards-1`, `.painel-cards-2`, `.painel-cards-3`)**:
-   - **Comment**: Styles the card containers with a specific background color and height, grouping multiple cards together.
+   - **background-color: #004d00;**: Sets a dark green background color for the card containers.
+   - **width: 100%;**: Ensures the card containers span the full width of their containing element.
+   - **height: 30%;**: Sets the height of the card containers to 30% of the viewport height.
+   - **´Comment`**: Styles the card containers with a specific background color and height, grouping multiple cards together.
 
 ### 17. **Card (`.card`)**:
    - **Comment**: Defines the size, positioning, and background color of individual cards within the card containers.
