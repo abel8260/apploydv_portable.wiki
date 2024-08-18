@@ -1,4 +1,6 @@
+The images used in this HTML structure play a key role in enhancing the visual appeal and user experience of the webpage. Each image serves a specific purpose, whether it's to represent an icon, convey text, highlight themes, or indicate ratings within different content sections. These visual elements help to organize information, making it easier for users to navigate and understand the content at a glance. By integrating these images thoughtfully, the design not only becomes more engaging but also more intuitive for users.
 
+Description of the purpose of these images:
 
 ### 1. **Recente Image (`./img_geral/popular.png`)**:
    - **Purpose**: This image, labeled "popular.png," is likely used to represent or highlight the most recent or trending content within the `painel-nav-1-recente` section. Its role is to visually indicate the section's focus on popular items, drawing attention to this part of the page.
