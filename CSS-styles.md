@@ -125,7 +125,10 @@ It emphasizes:
    - **´Comment`**: Defines the size, positioning, and background color of individual cards within the card containers.
 
 ### 18. **Card Content (`.card-div_geral-1`, `.card-div_geral-2`, `.card-div_geral-3`)**:
-   - **Comment**: Styles the divisions within each card, including sections for icons, text, and additional content. Each division has specific dimensions and background colors.
+   - **width: 100%;**: Ensures each card’s content spans the full width of the card.
+   - **height: 90%;**: Sets the height of each card’s content to 90% of the card’s height.
+   - **background-color: #006600;**: Sets a dark green background color for each card’s content.
+   - **´Comment`**: Styles the divisions within each card, including sections for icons, text, and additional content. Each division has specific dimensions and background colors.
 
 ### 19. **Card Hover and Active States (`.card-div_geral-1_sp1`, `.card-div_geral-1_sp2`)**:
    - **Comment**: Defines the styles for different sections within the card, adjusting sizes and colors.
