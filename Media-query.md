@@ -35,8 +35,23 @@ The media query in the CSS of the provided HTML code plays a crucial role in ada
    - The modifications made to these CSS classes are aimed at improving user experience on smaller screens. By making containers span the full width, centering text, increasing image prominence, and adjusting image sizes, the design becomes more accessible and engaging for mobile users. These changes address common issues faced on smaller devices, such as cramped layouts and hard-to-read text, ensuring that the website remains user-friendly and visually appealing.
 
 ### 3. **Card Layout Adjustments**:
-   - **`.painel-cards-1`, `.painel-cards-2`, `.painel-cards-3`**: These classes are adjusted to have a height of 450% and width of 100%, allowing the cards to expand and stack vertically, which is more suitable for mobile screens. This layout ensures that the cards are easily accessible and do not appear cramped.
-   - **`.card`**: The width is set to 99%, and height is adjusted to 26.7%, optimizing the card size for mobile screens. The increased width allows cards to fill the screen width, while the adjusted height ensures they are viewable without excessive scrolling.
+### 3.1. **.painel-cards-1, .painel-cards-2, .painel-cards-3**:
+   - The `.painel-cards-1`, `.painel-cards-2`, and `.painel-cards-3` classes are designed with a height of 450% and width of 100%, creating a layout where the cards expand vertically. This adjustment makes the cards stack vertically on smaller screens, which is a more practical arrangement for mobile devices. By occupying the full width of the screen and extending vertically, these classes ensure that each card is easily visible and accessible without being squeezed or truncated, enhancing the usability of the mobile layout.
+
+### 3.2. **.card**:
+   - The `.card` class is configured with a width of 99% and a height of 26.7%, optimizing the card's dimensions for mobile screens. The width setting allows each card to nearly span the entire width of the viewport, ensuring it fits well within the screen. The height adjustment of 26.7% ensures that the cards are sized appropriately for mobile viewing, minimizing the need for excessive scrolling. This balanced sizing helps in maintaining a clean and user-friendly interface on smaller devices.
+
+### 3.3. **Vertical Expansion**:
+   - By setting the height of the `.painel-cards-1`, `.painel-cards-2`, and `.painel-cards-3` classes to 450%, the cards are allowed to expand vertically. This vertical expansion is beneficial for mobile screens, where horizontal space is limited. The vertical stacking of cards helps in accommodating more content in a manageable way, making it easier for users to navigate through the cards without encountering layout issues.
+
+### 3.4. **Full Width Utilization**:
+   - The width of 100% for the `.painel-cards-1`, `.painel-cards-2`, and `.painel-cards-3` classes ensures that the cards utilize the full width of the screen. This full-width approach helps in maximizing the use of available screen space, preventing any gaps or awkward spacing that might occur if the cards were narrower. It also ensures that the content within each card is displayed prominently and effectively, enhancing the overall visual appeal and user experience.
+
+### 3.5. **Card Sizing**:
+   - The `.card` class's width of 99% and height of 26.7% are specifically tailored for mobile screens. The near-full-width setting allows the cards to fit comfortably within the mobile viewport, making them easy to interact with. The height adjustment ensures that the cards are proportioned well, preventing them from appearing too small or overly large on smaller screens. This careful sizing ensures a balance between visibility and usability.
+
+### 3.6. **User Accessibility**:
+   - The adjustments made to the `.painel-cards-1`, `.painel-cards-2`, `.painel-cards-3`, and `.card` classes contribute significantly to user accessibility on mobile devices. By expanding the cards vertically, utilizing the full width, and optimizing the height, the design ensures that the cards are easily accessible and readable. These changes help in creating a mobile-friendly layout that enhances the overall user experience by providing a clean, well-organized interface.
 
 ### 4. **Visual and Functional Enhancements**:
    - **`.recente`**: The width is set to 100%, ensuring that recent or featured images are displayed prominently on smaller screens. This adjustment helps maintain the focus on key content.
