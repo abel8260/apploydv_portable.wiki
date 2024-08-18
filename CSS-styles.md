@@ -46,6 +46,9 @@ It emphasizes:
    - **´Comment`**: Styles the top menu bar with a black background and sets its height to 10% of the viewport height.
 
 ### 7. **Title Container (`.div_title_geral`)**:
+   - **background-color: black;**: Sets a black background color for the title container.
+   - **width: 100%;**: Ensures the title container spans the full width of its containing element.
+   - **height: 30%;**: Sets the height of the title container to 30% of the viewport height.
    - **Comment**: Styles the title section with a black background and sets its height to 30% of the viewport height.
 
 ### 8. **Title Image (`.img_title`)**:
