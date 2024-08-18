@@ -91,7 +91,8 @@ It emphasizes:
    - **´Comment`**: Sets the color, padding, and positioning of text within the navigation section.
 
 ### 13. **Hover and Active States (`.div_sp_1_ger_2:hover`, `.div_sp_1_ger_2:active`, `.div_sp_2_ger_2:hover`, `.div_sp_2_ger_2:active`)**:
-   - **Comment**: Changes the background color of side panels when hovered over or activated to enhance interactivity.
+   - **background-color: black;**: Changes the background color to black when the side panels are hovered over or activated, enhancing interactivity.
+   - **´Comment`**: Changes the background color of side panels when hovered over or activated to enhance interactivity.
 
 ### 14. **Panel Image (`.img_painel_1`)**:
    - **Comment**: Sets the dimensions and positioning of an image within a panel section.
