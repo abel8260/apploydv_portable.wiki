@@ -65,12 +65,12 @@ It emphasizes:
    - **´Comment`**: Defines the style for a panel section with a black background and a height of 10% of the viewport height.
 
 ### 10. **Side Panel (`.div_sp_1_ger_2`)**:
-   - **background-color: grey;: Sets a grey background color for the side panel.
-   - **width: 6.7%;: Sets the width of the side panel to 6.7% of its containing element’s width.
-   - **height: 97.5%;: Sets the height of the side panel to 97.5% of its containing element’s height.
-   - **float: left;: Floats the side panel to the left, allowing other content to wrap around it.
-   - **border: 2px solid #ccc;: Adds a 2-pixel solid light grey border around the side panel.
-   - **border-radius: 17%;: Rounds the corners of the side panel with a 17% radius.
+   - **background-color: grey;**: Sets a grey background color for the side panel.
+   - **width: 6.7%;**: Sets the width of the side panel to 6.7% of its containing element’s width.
+   - **height: 97.5%;**: Sets the height of the side panel to 97.5% of its containing element’s height.
+   - **float: left;**: Floats the side panel to the left, allowing other content to wrap around it.
+   - **border: 2px solid #ccc;**: Adds a 2-pixel solid light grey border around the side panel.
+   - **border-radius: 17%;**: Rounds the corners of the side panel with a 17% radius.
    - **´Comment`**: Styles a side panel with a grey background, border, and rounded corners. Floats it to the left.
 
 ### 11. **Opposite Side Panel (`.div_sp_2_ger_2`)**:
