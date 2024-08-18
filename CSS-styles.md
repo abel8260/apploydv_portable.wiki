@@ -131,7 +131,8 @@ It emphasizes:
    - **´Comment`**: Styles the divisions within each card, including sections for icons, text, and additional content. Each division has specific dimensions and background colors.
 
 ### 19. **Card Hover and Active States (`.card-div_geral-1_sp1`, `.card-div_geral-1_sp2`)**:
-   - **Comment**: Defines the styles for different sections within the card, adjusting sizes and colors.
+   - **height**: 60%;, height: 70%;: Adjusts the height of specific sections within the card when hovered or activated, affecting their appearance.
+   - **´Comment`**: Defines the styles for different sections within the card, adjusting sizes and colors.
 
 ### 20. **Recent Section (`.painel-nav-1-recente`)**:
    - **Comment**: Styles the section for recent content with a background color and image.
