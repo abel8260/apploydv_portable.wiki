@@ -35,4 +35,5 @@
 
 ### 7. **Responsive Design**
    - **Overview:** Uses media queries to adapt the layout for mobile and desktop views.
-   - **Significance:** Enhances user experience by ensuring the page looks good on all devices.
+   - **Purpose:** Enhances user experience by ensuring the page looks good on all devices.
+   - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Media-query.
