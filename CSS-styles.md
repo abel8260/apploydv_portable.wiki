@@ -84,7 +84,7 @@ It emphasizes:
 
 ### 12. **Navigation Text (`.nav_1_p`)**:
    - **color**: white;: Sets the text color to white for better contrast against the black background.
-   - **padding**: 15px;: Adds 15 pixels of padding around the text for spacing.
+   - **padding 15px;**: Adds 15 pixels of padding around the text for spacing.
    - **left: 7%;**: Positions the navigation text 7% from the left edge of its containing element.
    - **top: 8%;**: Positions the navigation text 8% from the top of its containing element.
    - **position: relative;**: Allows for positioning adjustments relative to its normal flow.
