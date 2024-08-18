@@ -115,7 +115,14 @@ It emphasizes:
    - **´Comment`**: Styles the card containers with a specific background color and height, grouping multiple cards together.
 
 ### 17. **Card (`.card`)**:
-   - **Comment**: Defines the size, positioning, and background color of individual cards within the card containers.
+   - **width: 12%;**: Sets the width of each card to 12% of its containing element’s width.
+   - **height: 310%;**: Sets the height of each card to 310% of its containing element’s height.
+   - **top: 10%;**: Positions the card 10% from the top of its containing element.
+   - **float: left;**: Floats the card to the left, allowing other content to wrap around it.
+   - **margin-left: 0.5%;**: Adds 0.5% margin on the left side of the card for spacing.
+   - **position: relative;**: Allows for positioning adjustments relative to its normal flow.
+   - **border-radius: 20px;**: Rounds the corners of the card with a 20-pixel radius.
+   - **´Comment`**: Defines the size, positioning, and background color of individual cards within the card containers.
 
 ### 18. **Card Content (`.card-div_geral-1`, `.card-div_geral-2`, `.card-div_geral-3`)**:
    - **Comment**: Styles the divisions within each card, including sections for icons, text, and additional content. Each division has specific dimensions and background colors.
