@@ -103,7 +103,10 @@ It emphasizes:
    - **´Comment`**: Sets the dimensions and positioning of an image within a panel section.
 
 ### 15. **Panel Backgrounds (`.painel-imgs`, `.painel-imgs1`, `.painel-imgs2`, etc.)**:
-   - **Comment**: Defines the background colors and dimensions for various panel sections, including image panels and card sections.
+   - **background-color: #339933;, background-color: #669933;, background-color: #99cc66;**: Sets various background colors for different panel sections, creating a visual hierarchy.
+   - **width: 33%;, width: 100%;:**: Defines the width of the panel sections relative to their containing element.
+   - **height: 60%;, height: 50%;, height: 100%;**: Sets the height of the panel sections to different percentages of their containing element’s height.
+   - **´Comment`**:  Defines the background colors and dimensions for various panel sections, including image panels and card sections.
 
 ### 16. **Card Container (`.painel-cards-1`, `.painel-cards-2`, `.painel-cards-3`)**:
    - **Comment**: Styles the card containers with a specific background color and height, grouping multiple cards together.
