@@ -52,7 +52,12 @@ It emphasizes:
    - **´Comment`**: Styles the title section with a black background and sets its height to 30% of the viewport height.
 
 ### 8. **Title Image (`.img_title`)**:
-   - **Comment**: Sets the dimensions and positioning of an image within the title section.
+   - **width: 33%;**: Sets the width of the title image to 33% of its containing element’s width.
+   - **height: 80%;**: Sets the height of the title image to 80% of its containing element’s height.
+   - **top: 10%;**: Positions the image 10% from the top of its containing element.
+   - **left: 33%;**: Positions the image 33% from the left of its containing element.
+   - **position: relative;**: Allows for positioning adjustments relative to its normal flow.
+   - **´Comment`**: Sets the dimensions and positioning of an image within the title section.
 
 ### 9. **Panel Container (`.div_geral_2_painel`)**:
    - **Comment**: Defines the style for a panel section with a black background and a height of 10% of the viewport height.
