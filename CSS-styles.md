@@ -74,7 +74,13 @@ It emphasizes:
    - **´Comment`**: Styles a side panel with a grey background, border, and rounded corners. Floats it to the left.
 
 ### 11. **Opposite Side Panel (`.div_sp_2_ger_2`)**:
-   - **Comment**: Styles another side panel with similar properties to the previous one but floats it to the right.
+   - **background-color: grey;**: Sets a grey background color for the opposite side panel.
+   - **width: 9%;**: Sets the width of the opposite side panel to 9% of its containing element’s width.
+   - **height: 97.5%;**: Sets the height of the opposite side panel to 97.5% of its containing element’s height.
+   - **float: right;**: Floats the opposite side panel to the right, allowing other content to wrap around it.
+   - **border: 2px solid #ccc;**: Adds a 2-pixel solid light grey border around the opposite side panel.
+   - **border-radius: 17%;**: Rounds the corners of the opposite side panel with a 17% radius.
+   - **´Comment`**: Styles another side panel with similar properties to the previous one but floats it to the right.
 
 ### 12. **Navigation Text (`.nav_1_p`)**:
    - **Comment**: Sets the color, padding, and positioning of text within the navigation section.
