@@ -29,6 +29,7 @@
    - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Card-Layout.
 
 ### 6. **Image Handling**
+   - **Overview:** These 10 images are integral to the webpage's design, each contributing to the overall user experience by visually representing content, themes, and important details within various sections. Icons and text images help identify and label specific content, while thematic and rating images enhance the visual coherence and appeal. Together, they create a more engaging and navigable interface, allowing users to quickly grasp the purpose and quality of the content presented.
    - **Purpose:** Uses images to visually represent different content within the cards and navigation panels.
    - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Image-Handling.
 
