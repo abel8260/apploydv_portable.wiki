@@ -1,0 +1,1 @@
+Custom the folder in windows: [(click here)](https://raw.githubusercontent.com/abel8260/apploydv_portable/main/icon_definition_apply.md)
