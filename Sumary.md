@@ -24,8 +24,9 @@
   
 
 ### 5. **Card Layout (`painel-cards-1`)**
-   - **Structure:** Divided into sections (`card-div_geral-1`, `card-div_geral-2`, `card-div_geral-3`) to display app icons, text, themes, and ratings.
-   - **Interactivity:** Each card links to an external website, providing additional content.
+   - **Overview:** The purpose of the `painel-cards-1` element is to organize and showcase multiple content items in a structured and visually appealing manner. It serves as a container that groups various cards together, each representing individual content like products, articles, or features. This organization not only enhances the visual presentation but also improves user navigation by making it easier to browse through different items at a glance. The design and layout of `painel-cards-1` help highlight key content, ensuring that it captures user attention and encourages interaction.
+   - **Purpose:**The `painel-cards-1` element is designed to efficiently group and present multiple content items, facilitating easy navigation and enhancing the visual appeal of the webpage..
+   - **Link:** https://github.com/abel8260/apploydv_portable/wiki/Card-Layout.
 
 ### 6. **Image Handling**
    - **Purpose:** Uses images to visually represent different content within the cards and navigation panels.
